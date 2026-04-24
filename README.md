@@ -102,6 +102,24 @@ represented in this pack:
 If Mega Crit ships voice lines for any of them in a future patch, this
 pack will be updated.
 
+## Future: per-Ancient splits
+
+Right now the four voiced Ancients share this pack because none of them
+— except Darv — has enough emotion variety to cover the CESP categories
+on their own. If Mega Crit expands VO for individual Ancients in future
+patches (e.g., Tanx gains `greeting` / `thank_yous` / `die`; Neow
+develops distinct emotional groups instead of a single murmur bank),
+those Ancients will be extracted into their own packs:
+
+- `sts2_darv` — The Hoarder
+- `sts2_neow` — Mother of Resurrection (Exiled)
+- `sts2_nonupeipe` — Serendipity Incarnate
+- `sts2_tanx` — Khimera King
+
+This pack will remain as the "pantheon" compilation after that, or may
+retire in favor of the individual packs — depending on how much each
+character's VO grows.
+
 ## Source
 
 Audio is extracted from the game's FMOD Studio sound banks:
