@@ -3,7 +3,7 @@
   "name": "sts2_ancients",
   "display_name": "Slay the Spire 2 Ancients",
   "description": "Voice lines from the four vocal Ancients of Slay the Spire 2 — Darv the Hoarder, Neow the Exiled, Nonupeipe the Serendipity Incarnate, and Tanx the Khimera King.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "flavono123",
     "github": "flavono123"
@@ -16,47 +16,47 @@
         {
           "file": "sounds/nonupeipe_welcome_1.wav",
           "label": "Nonupeipe welcome 1",
-          "sha256": "19963019c83824332e4488effceb85f44f652dac18c67314a7a22657a2c1a991"
+          "sha256": "b7b80be49ba1da12a2e058786ae3806046b84fc479675215be035fe2dcfb371a"
         },
         {
           "file": "sounds/nonupeipe_welcome_2.wav",
           "label": "Nonupeipe welcome 2",
-          "sha256": "5705c18ca1ab646b0ee6d4d9f2a5bef969643b7e0013d6cb8a973fcb0207ad4d"
+          "sha256": "5282035dd01fe580a1bf7fdcb12d1471593b08ccad03750c9980a6c0e6f1ba5f"
         },
         {
           "file": "sounds/nonupeipe_welcome_3.wav",
           "label": "Nonupeipe welcome 3",
-          "sha256": "bb0d5bef70b8f6ad137ba04b5acbba729753a90fccb88862c0e6daec93973018"
+          "sha256": "ca6fae8ea39cef9964a63c0f0bf3baeec029be8358fc788563dc3188bbf731c3"
         },
         {
           "file": "sounds/nonupeipe_welcome_4.wav",
           "label": "Nonupeipe welcome 4",
-          "sha256": "9b58cbfe045d4111bf6b458b24d5d2beb0e2e57670ca44770581badf3843e3bf"
+          "sha256": "ed8da87e8995ecb2283452abf98b97fe23f09873b71fa167800943e0fa4e51b9"
         },
         {
           "file": "sounds/nonupeipe_welcome_5.wav",
           "label": "Nonupeipe welcome 5",
-          "sha256": "8c08de25b8c0a0a04f2f8dbd76daf032b6b8cb9b5dd9c1bf388cc51bda6598c0"
+          "sha256": "602bf33360bbb657a6ac0556fce4ee0f7ae39ada80d0ecc0f8b54427765ed1b8"
         },
         {
           "file": "sounds/nonupeipe_welcome_6.wav",
           "label": "Nonupeipe welcome 6",
-          "sha256": "7cee4975f6c53274428ceadda489ec0918117fbbb66bebaaf8287aefaae3bec3"
+          "sha256": "6a62ed0d473565f0ac6c5b843c8f38b50468905c540720fcae2a55396858cac5"
         },
         {
           "file": "sounds/darv_intro_1.wav",
           "label": "Darv intro 1",
-          "sha256": "6efb3f12d724f0fa54b0d945122367a2df12c82e1bb85d3305118c7fc67b6af3"
+          "sha256": "6368e0e71f7d822b8a66f0fe6832e370eb9b5448a401f7809009d733e4e5b4a0"
         },
         {
           "file": "sounds/darv_intro_2.wav",
           "label": "Darv intro 2",
-          "sha256": "dd789fdc891ff429179f900a89fa56721dfb632a62f70c421a9c3d6649e9850d"
+          "sha256": "c030da34f46b64e7ff400e90c3c2c35beb67a4fd7ae3daaa4df06886f9ef0da1"
         },
         {
           "file": "sounds/darv_intro_3.wav",
           "label": "Darv intro 3",
-          "sha256": "5290deaa7013dc69b1db37b2d13527199a640e3705c4fd73dfb94f4cfedfedc3"
+          "sha256": "1bcf49cc3eeb34631ecbd2d56dad596c1524e3e50b82efb18fa80f7ec4a8819c"
         }
       ]
     },
@@ -65,32 +65,32 @@
         {
           "file": "sounds/tanx_laughter_1.wav",
           "label": "Tanx laughter 1",
-          "sha256": "b4ba74a7c4bcd9357f09489d9e1802292ea89f5841d6a074f37f6fb2ebb5c7ab"
+          "sha256": "53b6a6b390ad06a3c1dfdfaa62a6d17ef7cf92f72e2ed5c8d0dd0ec181421443"
         },
         {
           "file": "sounds/tanx_laughter_2.wav",
           "label": "Tanx laughter 2",
-          "sha256": "12652d827e67483cf30cf61bb9a608c5b1afac85fb88308b4156ab033f272325"
+          "sha256": "2531b651db027e4ed0811782ff4540faf0858503e293ce614f2a05e2b846a91f"
         },
         {
           "file": "sounds/tanx_laughter_3.wav",
           "label": "Tanx laughter 3",
-          "sha256": "0df4e6847a5b5f1a9406df60f48e99588bf6dbd38a0098e7fb83b91e1d8877df"
+          "sha256": "32836ad320827c1dac8c3ff27a857f42be5870bea9f12768955d672099cb9314"
         },
         {
           "file": "sounds/tanx_laughter_4.wav",
           "label": "Tanx laughter 4",
-          "sha256": "7c5084b5b44ae3e5c088e5608cf36d1b574c3b4ae616ca89575a218f43f36170"
+          "sha256": "3390865b91ad6a94e65c279e1e4f09150273a716064f926d693ffccf2cd26e43"
         },
         {
           "file": "sounds/tanx_laughter_5.wav",
           "label": "Tanx laughter 5",
-          "sha256": "cc8a218d3b4461ba2df1051f2314f73074b75d3dfbf12aa675fbb041557acc20"
+          "sha256": "8d4eb7c3480d15de741f5b55118c8755dd1dba7338b2bc1505d6af1bda121992"
         },
         {
           "file": "sounds/tanx_laughter_6.wav",
           "label": "Tanx laughter 6",
-          "sha256": "19ab5e638eeb0ac3130f67ed5a817781ab412feff83275f7d4f05057569c2d59"
+          "sha256": "6a8fc85a80fe7c625604b7fe2e28596d2452ceadfaf572ddc552933917014bd4"
         }
       ]
     },
@@ -99,62 +99,62 @@
         {
           "file": "sounds/darv_excited_1.wav",
           "label": "Darv excited 1",
-          "sha256": "c0e518ad053c634e830e8bfbf99b224b52746a018aef5460c7f7ff8bf5feea8a"
+          "sha256": "1ad2ade36118489bb93cd836b112c07c25f5cffeb453761b71162add69ca6ef6"
         },
         {
           "file": "sounds/darv_excited_2.wav",
           "label": "Darv excited 2",
-          "sha256": "a2ca4c6c667a30ed396fcef5692587089a1298d8dc5ae66788573c7492e3fefd"
+          "sha256": "fc0e2458b426ea95b66055fbab561cce4b00662a412d1472a9126fbc5b0659ce"
         },
         {
           "file": "sounds/darv_excited_3.wav",
           "label": "Darv excited 3",
-          "sha256": "46d82922f030331fe5bc71f9c8ed99803607004bd111b82e374257304c4cde42"
+          "sha256": "d913f21604a894f966e165f9e4f1831066a9fae8900b3fa7360a963305c78c43"
         },
         {
           "file": "sounds/darv_endeared_1.wav",
           "label": "Darv endeared 1",
-          "sha256": "890b29b91d1ead1837079defe6c80b8e6352d7230b2fb3788be4ff3a52abf1ee"
+          "sha256": "47e98a6620a01f5b1cdd7f61aeb5808b3b9e63e3966a4b7e703c0ac23d5624ee"
         },
         {
           "file": "sounds/darv_endeared_2.wav",
           "label": "Darv endeared 2",
-          "sha256": "e9c8f701521e21977d5d7aa6d69dc8add1016c9672da65dfd2e7ba9c6022198b"
+          "sha256": "877fbff62f7d730f499a86125474a58bf5cb7330acf3ef148f30e8b2b731be9f"
         },
         {
           "file": "sounds/darv_endeared_3.wav",
           "label": "Darv endeared 3",
-          "sha256": "48afd564d75b3493a61ab941be4bff396d3b783ce43e6f87ed6ccdb915952ed0"
+          "sha256": "3d63cffd6f7339a32f17110414b6600df285c9e7e146889929ad92668a5a51c2"
         },
         {
           "file": "sounds/tanx_roar_1.wav",
           "label": "Tanx roar 1",
-          "sha256": "07738b38b42d496c8fa73bdb27467d6492b19d18b7b967123b394c8c23b22e1b"
+          "sha256": "4f8ece7319fd5182418359614ed63b6fd91d6a83cbaee5fcafab749df16b848d"
         },
         {
           "file": "sounds/tanx_roar_2.wav",
           "label": "Tanx roar 2",
-          "sha256": "e0bbb727d46f040b806b3489bf85c1d6ac10f0fa2a601e3f9758fcc054feaea9"
+          "sha256": "0305f70911a5c05745744b123d987c739cb6b72dd8e71ab7752f2f78045fe2c1"
         },
         {
           "file": "sounds/tanx_roar_3.wav",
           "label": "Tanx roar 3",
-          "sha256": "a85b88a715000ef37827229a3d72802e8cc63cd44d22265347ed8a8abdb5bbc1"
+          "sha256": "1eac97e67a771b41cb14001ab9fee6b01db00ce70312242ab7eb7e4826913343"
         },
         {
           "file": "sounds/tanx_roar_4.wav",
           "label": "Tanx roar 4",
-          "sha256": "f58264d5b7b96f1450edfbb6d20557a0ba76f53227de951cf972ef0e1f77f052"
+          "sha256": "d35924b73452c25f4c9d132e6da8a30aa8ae1db9cf269ac18cdeadcae5a52ff2"
         },
         {
           "file": "sounds/tanx_roar_5.wav",
           "label": "Tanx roar 5",
-          "sha256": "60da8f7b18ea23e0b1154704380f507d187b341d2c03d9d49d9c3c95ddc1fd4e"
+          "sha256": "5c1c34cfcc3a9f495e4259bb598162c3d638c20a6d85448dbab4b4d2212f560f"
         },
         {
           "file": "sounds/tanx_roar_6.wav",
           "label": "Tanx roar 6",
-          "sha256": "83198a3e1445d202a0e87ea9463c07559845a8db781a299f4f0fe53de0ca1ae4"
+          "sha256": "0ef1051299e7bb63614c673f0623400568c0f7521417d0c1b5141c8da92bafd6"
         }
       ]
     },
@@ -163,42 +163,42 @@
         {
           "file": "sounds/darv_pain_1.wav",
           "label": "Darv pain 1",
-          "sha256": "c35e4de2531a9270e12b10f3bcebe1b94a1d0e3241956c3b2ef30ddf679aa3b6"
+          "sha256": "921d231ee19b7fe4957bddad21fab34e88f7cc76434a0167c558cafc3dc13f4d"
         },
         {
           "file": "sounds/darv_pain_2.wav",
           "label": "Darv pain 2",
-          "sha256": "d6ef0410f9c5e8e659dd3d2077637c03eba4a02b801fd5c8b6726518454ad8b4"
+          "sha256": "e149c1ff4fdfca3a66cced674573ca202ba10b5a2420dd2b42267b2f4ce57db5"
         },
         {
           "file": "sounds/darv_pain_3.wav",
           "label": "Darv pain 3",
-          "sha256": "3e2db59ce3063cd6e95d38517a0b1e5f4ca5fa6a91d2a3bfa79168fc6c15b040"
+          "sha256": "9b70ae9debfb70341dfcc2b7eee252e5acf043ea7158da7d73323d3d8f21f5fb"
         },
         {
           "file": "sounds/darv_pain_4.wav",
           "label": "Darv pain 4",
-          "sha256": "c349924ba6ecdee0375afdf2631ec88309b494a2dec43014fc2b49cfbd2dc07b"
+          "sha256": "ca6cea5de12d7f16bc933b5f14d92f53438685089a3ff9295ce6de091a3a7093"
         },
         {
           "file": "sounds/darv_pain_5.wav",
           "label": "Darv pain 5",
-          "sha256": "bf03d66fb4e4813ad3c63bf952830c7d1c1a3ebcd0ef72bf30e438b0326da415"
+          "sha256": "1e4ed67146e64f8a23be8995907eac7e8292db8feddf47c5a72c69a4a6ac8805"
         },
         {
           "file": "sounds/nonupeipe_grossed_out_1.wav",
           "label": "Nonupeipe grossed out 1",
-          "sha256": "b15418b1c0ee162687dcbdb9af5456c5f8eb5d433d98d0df74b0521c6ac6b103"
+          "sha256": "3f0159ed2e8ac1423113f0ec2ece125cdbbcdc660a4b69ba88620cbd9a02bb42"
         },
         {
           "file": "sounds/nonupeipe_grossed_out_2.wav",
           "label": "Nonupeipe grossed out 2",
-          "sha256": "83b01c712d3c5aa73031f613438ec45a9f42b0ad10d60ce1b75009e1cccca939"
+          "sha256": "0005a198cdea40989dc184afaae7fafc8e869163a24a2bbda8dba2a277921440"
         },
         {
           "file": "sounds/nonupeipe_grossed_out_3.wav",
           "label": "Nonupeipe grossed out 3",
-          "sha256": "17d55289cb18be2e511a25225f6f6d29f753179835c0dd63db9f73e12437d98b"
+          "sha256": "b7b34ac1de4c3e196658c72c2c4ccff9882f1b60a747977f3994a905d15ac3b8"
         }
       ]
     },
@@ -207,72 +207,72 @@
         {
           "file": "sounds/neow_1.wav",
           "label": "Neow murmur 1",
-          "sha256": "cc1e6bcf564cb8a574333172beee5d6cfa54868f54f4ca5afe4b5ff37b523ff0"
+          "sha256": "80a0f582e2a2987adcffcd33e41b4a1126a7d8dfa60e5df19559a980729f5bf0"
         },
         {
           "file": "sounds/neow_2.wav",
           "label": "Neow murmur 2",
-          "sha256": "54696cf5804d3cd8bb2296aa96e1e435062567ce0d6aa01c724c57c9097f5c2d"
+          "sha256": "6f54cd8493f0da972b5fb0c09b266e1e5da5e6f44627cd5d51550df3073aa955"
         },
         {
           "file": "sounds/neow_3.wav",
           "label": "Neow murmur 3",
-          "sha256": "40c39489a8d731fb18ec62f6574c596165198abe003636494ce5f0d5df6ad695"
+          "sha256": "91b39da03cdd23cd8ddd654008ea56e382dea1689c5db376b85c7f0624060f5b"
         },
         {
           "file": "sounds/neow_4.wav",
           "label": "Neow murmur 4",
-          "sha256": "3603ce2d69cbd4de4a1b2606ebd822b6136e3775da601545e6853d06d6170bc1"
+          "sha256": "12d40bb5adf913e75de191039956f61552eaf2adcdb512ce0230ebc9b2660e87"
         },
         {
           "file": "sounds/neow_5.wav",
           "label": "Neow murmur 5",
-          "sha256": "0ec8969b456e9f910615bbb944750769d29d4c097f3e42486359e912254990ab"
+          "sha256": "c5e5ca563c2952235c5e042d776e181bc5922e6d8da96b505c900ed804907421"
         },
         {
           "file": "sounds/neow_6.wav",
           "label": "Neow murmur 6",
-          "sha256": "fc08bfeecd8f811d3120146d4b32853c9647bc26ccf79aedae8c24e95738493e"
+          "sha256": "0da0ae4970505b876f887e727e0eb77047ee655a8bfc47854321374290bda818"
         },
         {
           "file": "sounds/neow_7.wav",
           "label": "Neow murmur 7",
-          "sha256": "894e125254b4e1960f7e2e249f49ac9ee3f531e45d2d34888bafdd3ba177f8b1"
+          "sha256": "ae107fbeb65a3177dfcac135b1c646b155f2ba5a3ce5fa0d958f994a57f3aa05"
         },
         {
           "file": "sounds/neow_8.wav",
           "label": "Neow murmur 8",
-          "sha256": "fcbb5471731ec3ea92a2ae36628b371bfd1f9c95ae5fe868578b012329f2dac1"
+          "sha256": "7b5e5e90b960ec0fa67d89d96678aabb0f86f96946b5de30688b47c0acd3b8b7"
         },
         {
           "file": "sounds/neow_9.wav",
           "label": "Neow murmur 9",
-          "sha256": "af68ce7cbc9d3c15babb9c78a43210d5fbe5e76d5f6e28ff35a6a5d5a4cb29e5"
+          "sha256": "bb39bf53e1dc70c0cade174f79b0377e20aca4214653031cef96b88b778c6890"
         },
         {
           "file": "sounds/tanx_confusion_curiosity_1.wav",
           "label": "Tanx curiosity 1",
-          "sha256": "e8d5fc2aad80d0d9c299e8e120f4565b6f733fe63dcb800336e6faba174f3f89"
+          "sha256": "1c9759295dd54550145db91abede90747b53ab3e08a1f1773e784c5d21d845dd"
         },
         {
           "file": "sounds/tanx_confusion_curiosity_2.wav",
           "label": "Tanx curiosity 2",
-          "sha256": "9e50dd7faced62aa1a45328ee8eabcd67ce3d1a9c30f20c10792e42d6eb574d5"
+          "sha256": "ec59ab7593eb823bb948f31655056056f5923742601925f542757542eb492de4"
         },
         {
           "file": "sounds/tanx_confusion_curiosity_3.wav",
           "label": "Tanx curiosity 3",
-          "sha256": "dc7e5fdcdbea295ddc99f28e08c28fb2870da25ccf43de95fef6e49d216dae68"
+          "sha256": "ffbe5296e6fab6c507d8fd03664470247d7f3d9f995eed269bcf98c4a8671485"
         },
         {
           "file": "sounds/tanx_confusion_curiosity_4.wav",
           "label": "Tanx curiosity 4",
-          "sha256": "3740f1f3e8fb1f1a69a7ced7742a91a48443eb50cf09f295cf14294e2e73aaef"
+          "sha256": "9dddb6a0a5065ce6043f26c9bff72bdb7d1df38e6b29e96cbfa00ef5bae2b5ca"
         },
         {
           "file": "sounds/tanx_confusion_curiosity_5.wav",
           "label": "Tanx curiosity 5",
-          "sha256": "357b54817aed72afa45db22845821c80af8feb94c02deef22a4776a5ff3cb3c1"
+          "sha256": "ebd190924e6058576e4a9b20f80fa777641a05f4e8c1feed377200772780ef72"
         }
       ]
     },
@@ -281,52 +281,52 @@
         {
           "file": "sounds/darv_fear_1.wav",
           "label": "Darv fear 1",
-          "sha256": "426b4e846c410d77e2f24d6662ecc99d02bf3a9c482dbd0e0d8bdea3604b3522"
+          "sha256": "662f1b2efc64f53fdb970b689cdd3fc8a3404ec6b5693abf1b666ca948e1d08d"
         },
         {
           "file": "sounds/darv_fear_2.wav",
           "label": "Darv fear 2",
-          "sha256": "e66213d216e7cf6a5e5a57091272e303a52163a2d739ae753ee38538e3f5a516"
+          "sha256": "78640ffff84e36334db1d3af87378aa62c285029fac78bbcbc12de3bf6019b4b"
         },
         {
           "file": "sounds/darv_fear_3.wav",
           "label": "Darv fear 3",
-          "sha256": "08410037d4e32d9e0ed51267fb5dcdd230c458a7e87da14dc32e1ddb0b54b3e2"
+          "sha256": "56b07a9546ff9e6fba450d6844fd93426f1b3d121072c1e934a48345e7577053"
         },
         {
           "file": "sounds/darv_outta_1.wav",
           "label": "Darv outta 1",
-          "sha256": "e5341d94d07db53c985745012e6d1556c22e1ef4bd727de600e6f49c9a206acd"
+          "sha256": "3a19d6677df3c8f9406ce94fbb29e6be8e9715218f0a82ab25620cb8f719c637"
         },
         {
           "file": "sounds/darv_outta_2.wav",
           "label": "Darv outta 2",
-          "sha256": "24dec54d82f666403ed31fcbad58a4d8bb8b11b481b961543dcaed557cb1f9b8"
+          "sha256": "14428661fbbd290d34be38dacae8c5a348591e2341340c44c1b7d522a133a36a"
         },
         {
           "file": "sounds/darv_outta_3.wav",
           "label": "Darv outta 3",
-          "sha256": "bea6540842dcf5f91b642663f1a3d0c92bb63b43c2c5fb4004398a3b2f95c1f4"
+          "sha256": "fe563b23acc34d6ac73400cd6ad819ae2fb2fff2722f0284e97f8177ea39c3b3"
         },
         {
           "file": "sounds/nonupeipe_eeked_1.wav",
           "label": "Nonupeipe eeked 1",
-          "sha256": "cd37e5d00417f77ebf9872acf2e7881e7f4dfca71333c786ea4aed96584e077c"
+          "sha256": "9a70315a75a77ed043a04ca496e3a144fc947a3c349f9ac186f4778c7679fa39"
         },
         {
           "file": "sounds/nonupeipe_eeked_2.wav",
           "label": "Nonupeipe eeked 2",
-          "sha256": "8bba8a4b30a4766974b10f9ed80b38fdbe6f8f384f587148f623248725ac4870"
+          "sha256": "8f56c501b6f5b096a57fe5b50a51890fe9f03dcfb708e7921d7bc4cbaf6fe3a2"
         },
         {
           "file": "sounds/nonupeipe_eeked_3.wav",
           "label": "Nonupeipe eeked 3",
-          "sha256": "3d6425e7e14e395c4c60958ae204823d1eabed6377f580be2a6f9a2f14e4ada8"
+          "sha256": "d4112413350bff34bf877e5502f298ba577fe8ba6147ee94e77f2a277a917330"
         },
         {
           "file": "sounds/nonupeipe_eeked_4.wav",
           "label": "Nonupeipe eeked 4",
-          "sha256": "0a92b9f3f7478ece1696e539a525e2da1141addb316344acd23b16b406d37c73"
+          "sha256": "0f5ce2db3d6d9ea53dd27bff4b624f06123625ea96264ae3e373f47497b4512d"
         }
       ]
     },
@@ -335,17 +335,17 @@
         {
           "file": "sounds/nonupeipe_giggle_1.wav",
           "label": "Nonupeipe giggle 1",
-          "sha256": "87831cc07c0d62b2624466aecd12f009e949afd49a35ff1e2e8e0f639d4c7c62"
+          "sha256": "f566825d990eeed2fcf3c31ee4c96d204286562d60958f16ff8601d771402915"
         },
         {
           "file": "sounds/nonupeipe_giggle_2.wav",
           "label": "Nonupeipe giggle 2",
-          "sha256": "248ac670f2c6c54aa2987ac8e4f23f89eb5663ea1a4152ece785e0028ff914d1"
+          "sha256": "d4d4b4af7181066a3b2bc7cb59daa5532f5cd9ace88086d084ace407c4dbdc11"
         },
         {
           "file": "sounds/nonupeipe_giggle_3.wav",
           "label": "Nonupeipe giggle 3",
-          "sha256": "cf7904ae62d8ee7ef257a5c91f10bfe5c11cee62ba0cd4565a8c2b6bc5610123"
+          "sha256": "65693ecd4dd4ceb5f1394e2736a5bc09224b821f00fbff919c074b8237ef2c9f"
         }
       ]
     }
